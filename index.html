@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TG NOX STOCK INC. | Stock Markets</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#1b2a8f">
+<style>
+:root{--t:#0b1b3a;--m:#566179;--l:#dfe5f0;--b:#1249c4;--s:#f4f7fd;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{margin:0;background:#fff;color:var(--t);font:16px/1.65 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--l)}
+.w{max-width:1100px;margin:auto;padding:0 14px}
+.brand{font-size:20px;font-weight:800;color:var(--b);padding-top:12px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:10px 0}
+nav a{white-space:nowrap;text-decoration:none;color:var(--t);border:1px solid var(--l);border-radius:20px;padding:4px 14px;font-size:14px}
+.hero{background:var(--s);padding:34px 0;border-bottom:1px solid var(--l)}
+h1{font-size:clamp(28px,7vw,48px);line-height:1.15;margin:0 0 12px}
+h2{font-size:25px;margin:44px 0 4px}h3{font-size:17px;margin:20px 0 8px}p{margin:4px 0 14px;color:var(--m)}
+.btn{display:inline-block;background:var(--b);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:12px 20px}
+.box{border:1px solid var(--l);border-radius:12px;overflow:hidden;min-height:200px;margin-bottom:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}.two>div{min-width:0}
+select{width:100%;font:inherit;padding:12px;border-radius:10px;border:1px solid var(--l);margin-bottom:12px;background:#fff;color:var(--t)}
+details{border-bottom:1px solid var(--l);padding:12px 0}summary{font-weight:700;cursor:pointer}
+footer{background:var(--s);text-align:center;padding:30px 14px;margin-top:44px;border-top:1px solid var(--l)}footer a{overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}.card{border:1px solid var(--l);border-radius:12px;padding:12px;box-shadow:0 3px 12px #1249c40f}.card b{display:block;font-size:22px}
+input{font:inherit;padding:11px;border:1px solid var(--l);border-radius:10px;width:100%;margin-bottom:8px}button{font:inherit;background:var(--b);color:#fff;border:0;border-radius:10px;padding:10px 16px;margin:0 6px 8px 0}
+#flow{width:100%;max-width:640px;display:block;margin:auto}#flow text{font-size:11px;fill:var(--t)}.f{stroke-dasharray:7 4;animation:d 1s linear infinite}@keyframes d{to{stroke-dashoffset:-11}}@media(prefers-reduced-motion:reduce){.f{animation:none}}
+body{background:#f7f8ff}header{background:linear-gradient(100deg,#1b2a8f,#7b2ff7,#e0336f)}.brand{color:#fff}nav a{background:#fff;border:0}
+.hero{background:linear-gradient(135deg,#1249c4,#7b2ff7 55%,#e8740c);color:#fff}.hero p{color:#fff}.hero .btn{background:#fff;color:#1b2a8f;margin-bottom:6px}.hero .card{color:#0b1b3a}
+section h2{color:#fff;padding:12px 16px;border-radius:12px;background:linear-gradient(90deg,#1249c4,#12a4c4)}#fx h2{background:linear-gradient(90deg,#9a6b00,#e8740c)}#money h2,#heat h2{background:linear-gradient(90deg,#07714c,#17a673)}#tools h2,#screen h2{background:linear-gradient(90deg,#6a3fd1,#a64ddb)}#world h2,#news h2{background:linear-gradient(90deg,#b3245c,#e8556d)}
+.box,.card{background:#fff}.card{border-top:4px solid #7b2ff7}.tag{color:#fff;border-radius:8px;padding:6px 12px}footer{background:#0b1b3a;color:#fff}footer p a{color:#9fc0ff}
+html,body{overflow-x:clip}main.w{max-width:1280px}.flowbox{height:600px;border:2px solid #07714c}.flowtag{background:#0b1b3a;margin-top:26px}.chips{flex-wrap:wrap;overflow:visible}.chips a{background:#e8eeff}
+.flowcard{border:1px solid var(--l);border-radius:16px;background:#fff;padding:10px;box-shadow:0 6px 24px #1249c420}#flow{max-width:760px}#flow text{font-size:10px;font-weight:600}
+</style></head><body>
+<header><div class="w"><div class="brand">TG NOX STOCK INC.</div>
+<nav><a href="#tools2">Alerts</a><a href="#fx">Gold, Forex, Crypto</a><a href="#money">Money flow</a><a href="#tools">Tools</a><a href="#overview">Overview</a><a href="#india">India</a><a href="#stock">Stock details</a><a href="#screen">Screener</a><a href="#world">World</a><a href="#news">News</a><a href="#learn">Learn</a></nav></div></header>
+<div class="hero"><div class="w"><h1>Stock markets of India and the world</h1><p>Prices, charts, company financials, heatmaps, screeners and market news on one page.</p><a class="btn" href="#money">See live money flow</a> <a class="btn" href="#stock">Look up a stock</a><div class="card" style="background:#fff;margin-top:16px" id="clock"></div></div></div>
+<div data-w="ticker-tape" id="tape"></div>
+<main class="w">
+<section id="money"><h2>Money flow: US stocks</h2>
+<div class="flowcard"><div id="fs" role="status">Starting</div>
+<svg id="flow" viewBox="0 0 360 520"></svg><div class="stats" id="stats"></div>
+<small>Green is buy pressure and red is sell pressure. Estimated from price ticks of trades received since you opened the page, for 40 large US stocks. It is not actual order data.</small></div>
+<h3>Other countries</h3><p>Choose a market from the list inside the box.</p><div class="box" style="height:560px" data-w="stock-heatmap" data-cfg='{"dataSource": "SPX500", "grouping": "sector", "blockSize": "Value.Traded", "blockColor": "change", "hasTopBar": true, "isDataSetEnabled": true, "isZoomEnabled": false, "height": 560}'></div></section>
+<section id="fx"><h2>Gold, Silver, Dollar, Bitcoin and Ethereum</h2><p>Priority markets with price charts.</p><div class="two"><div><h3 class="tag" style="background:#b8860b">Gold</h3><div class="box" data-w="mini-symbol-overview" data-cfg='{"symbol": "OANDA:XAUUSD", "height": 220, "dateRange": "1M"}' style=""></div></div><div><h3 class="tag" style="background:#6b7a90">Silver</h3><div class="box" data-w="mini-symbol-overview" data-cfg='{"symbol": "OANDA:XAGUSD", "height": 220, "dateRange": "1M"}' style=""></div></div><div><h3 class="tag" style="background:#0a8a5f">US Dollar Index</h3><div class="box" data-w="mini-symbol-overview" data-cfg='{"symbol": "CAPITALCOM:DXY", "height": 220, "dateRange": "1M"}' style=""></div></div><div><h3 class="tag" style="background:#e8740c">Bitcoin</h3><div class="box" data-w="mini-symbol-overview" data-cfg='{"symbol": "BITSTAMP:BTCUSD", "height": 220, "dateRange": "1M"}' style=""></div></div><div><h3 class="tag" style="background:#6a3fd1">Ethereum</h3><div class="box" data-w="mini-symbol-overview" data-cfg='{"symbol": "BITSTAMP:ETHUSD", "height": 220, "dateRange": "1M"}' style=""></div></div></div>
+<h3>Live Bitcoin and Ethereum order flow</h3><p>Real Binance trades, counted since you opened the page.</p><div class="two"><div class="card" id="of_btcusdt">Bitcoin: connecting</div><div class="card" id="of_ethusdt">Ethereum: connecting</div></div>
+<h3>Full chart and signals</h3><div id="pick"><button data-s="OANDA:XAUUSD" style="background:#b8860b">Gold</button><button data-s="OANDA:XAGUSD" style="background:#6b7a90">Silver</button><button data-s="CAPITALCOM:DXY" style="background:#0a8a5f">US Dollar Index</button><button data-s="BITSTAMP:BTCUSD" style="background:#e8740c">Bitcoin</button><button data-s="BITSTAMP:ETHUSD" style="background:#6a3fd1">Ethereum</button></div><div class="box" id=fxc data-w="advanced-chart" data-cfg='{"symbol": "OANDA:XAUUSD", "autosize": true, "interval": "60", "theme": "light", "timezone": "Asia/Dhaka", "allow_symbol_change": true}' style="height:560px"></div>
+<div class="box" id=fxt data-w="technical-analysis" data-cfg='{"symbol": "OANDA:XAUUSD", "interval": "1h", "height": 450}' style=""></div>
+<h3>Metals, energy, currencies and crypto</h3><div class="box" data-w="market-quotes" data-cfg='{"symbolsGroups": [{"name": "Metals and energy", "symbols": [{"name": "OANDA:XAUUSD", "displayName": "Gold"}, {"name": "OANDA:XAGUSD", "displayName": "Silver"}, {"name": "OANDA:XPTUSD", "displayName": "Platinum"}, {"name": "OANDA:XCUUSD", "displayName": "Copper"}, {"name": "OANDA:WTICOUSD", "displayName": "WTI oil"}, {"name": "OANDA:BCOUSD", "displayName": "Brent oil"}, {"name": "OANDA:NATGASUSD", "displayName": "Natural gas"}]}, {"name": "Currencies", "symbols": [{"name": "FX:EURUSD", "displayName": "EUR/USD"}, {"name": "FX:GBPUSD", "displayName": "GBP/USD"}, {"name": "FX:USDJPY", "displayName": "USD/JPY"}, {"name": "FX_IDC:USDBDT", "displayName": "USD/BDT"}, {"name": "FX:AUDUSD", "displayName": "AUD/USD"}]}, {"name": "Crypto", "symbols": [{"name": "BITSTAMP:BTCUSD", "displayName": "Bitcoin"}, {"name": "BITSTAMP:ETHUSD", "displayName": "Ethereum"}, {"name": "BINANCE:BNBUSDT", "displayName": "BNB"}, {"name": "BINANCE:SOLUSDT", "displayName": "Solana"}, {"name": "BINANCE:XRPUSDT", "displayName": "XRP"}]}], "height": 800, "showSymbolLogo": true}' style=""></div>
+<h3>Currency cross rates</h3><div class="box" data-w="forex-cross-rates" data-cfg='{"currencies": ["USD", "EUR", "GBP", "JPY", "AUD", "CHF", "BDT"], "height": 450}' style=""></div></section>
+<section id="tools"><h2>My watchlist</h2><input id="wi" placeholder="Symbol, for example BSE:TATASTEEL or NASDAQ:META" aria-label="Symbol"><button id="add">Add to watchlist</button><div id="wl"></div>
+<h2>SIP calculator</h2><div class="two"><label>Monthly amount (৳ BDT)<input id="sa" type="number" value="5000" min="0"></label><label>Expected yearly return (%)<input id="sr" type="number" value="12" min="0"></label><label>Years<input id="sy" type="number" value="10" min="1" max="50"></label></div><div class="card" id="so"></div></section>
+<section id="tools2"><h2>Price alerts</h2><p>For US stocks, Bitcoin and Ethereum. Works while this page is open.</p><select id="as" aria-label="Symbol"></select><input id="at" type="number" placeholder="Target price in USD"><button id="ab">Set alert</button><div id="am" role="status"></div><div id="al"></div>
+<h2>Risk calculator</h2><div class="two"><label>Account balance ($)<input id="rb" type="number" value="1000"></label><label>Risk per trade (%)<input id="rp" type="number" value="1"></label><label>Entry price ($)<input id="re" type="number" value="100"></label><label>Stop loss price ($)<input id="rs" type="number" value="95"></label></div><div class="card" id="ro"></div></section>
+<section id="overview"><h2>Market overview</h2><p>Indian shares and global indices at a glance.</p><div class="box" data-w="market-overview" id="ov"></div></section>
+<section id="india"><h2>India market</h2><p>Today's gainers, losers and most active shares on BSE, then quotes by sector.</p>
+<div class="box" data-w="hotlists" id="hot"></div><div class="box" data-w="market-quotes" id="qin"></div></section>
+<section id="stock"><h2>Stock details</h2><p>Choose a company to see its chart, technical rating, profile and financials.</p>
+<select id="sym" aria-label="Company"></select>
+<div class="box" data-w="symbol-info" id="si"></div>
+<div class="box" data-w="advanced-chart" id="ch" style="height:560px"></div>
+<div class="two"><div><h3>Technical analysis</h3><div class="box" data-w="technical-analysis" id="ta"></div></div>
+<div><h3>Company profile</h3><div class="box" data-w="symbol-profile" id="pr"></div></div></div>
+<h3>Financials</h3><div class="box" data-w="financials" id="fi"></div></section>
+<section id="screen"><h2>Indian stock screener</h2><p>Sort and filter Indian shares by price, change, volume, market value and more.</p><div class="box" data-w="screener" id="sc"></div></section>
+<section id="world"><h2>World markets</h2><p>Major indices and large companies by region.</p><div class="box" data-w="market-quotes" id="qw"></div></section>
+<section id="news"><h2>News and calendar</h2><div class="two"><div><h3>Stock market news</h3><div class="box" data-w="timeline" id="nw"></div></div><div><h3>Economic calendar</h3><div class="box" data-w="events" id="ev"></div></div></div></section>
+<section id="learn"><h2>Stock market basics</h2>
+<details open><summary>What is a share?</summary><p>A share is a small part of ownership in a company.</p></details>
+<details><summary>What are NSE and BSE?</summary><p>They are India's two main stock exchanges: the National Stock Exchange and the Bombay Stock Exchange.</p></details>
+<details><summary>What are Sensex and Nifty 50?</summary><p>Sensex tracks 30 large companies on BSE. Nifty 50 tracks 50 large companies on NSE.</p></details>
+<details><summary>What is volume?</summary><p>Volume is the number of shares traded in a period.</p></details>
+<details><summary>What is market capitalisation?</summary><p>It is the share price multiplied by the number of shares.</p></details>
+<details><summary>What is the P/E ratio?</summary><p>It is the share price divided by earnings per share. Compare it between similar companies.</p></details>
+<details><summary>What is money flow?</summary><p>It estimates buying and selling pressure from price and volume. It is not a record of who bought or sold.</p></details>
+</section>
+<p style="margin-top:30px">Market data is supplied by TradingView and may be delayed. This site is for information only and is not investment advice.</p>
+</main>
+<footer><p><a class="btn" href="https://wa.me/8801711983271" target="_blank" rel="noopener">WhatsApp</a> <a class="btn" href="https://t.me/KODNOX27" target="_blank" rel="noopener">Telegram</a></p><p>Trading carries a high risk of loss. Nothing here is investment advice.</p><a class="btn" href="https://6aef213512cb5.site123.me" target="_blank" rel="noopener">Visit Our Website</a>
+<p><a href="https://6aef213512cb5.site123.me">https://6aef213512cb5.site123.me</a></p><div>Creator: <b>MD HARUNUR RASHID</b></div></footer>
+<script>
+const $=i=>document.getElementById(i);
+const list=a=>a.split(' ').map(x=>({name:x,s:x}));
+const group=(name,a)=>({name,title:name,symbols:list(a)});
+const bse=a=>a.split(' ').map(x=>'BSE:'+x).join(' ');
+const world=[group('World indices','FOREXCOM:SPXUSD FOREXCOM:NSXUSD FOREXCOM:DJI INDEX:NKY INDEX:DEU40 FOREXCOM:UKXGBP'),group('United States','NASDAQ:AAPL NASDAQ:MSFT NASDAQ:NVDA NASDAQ:AMZN NASDAQ:GOOGL NYSE:JPM'),group('Europe','LSE:HSBA LSE:AZN XETR:SAP XETR:SIE EURONEXT:MC EURONEXT:ASML'),group('Asia','TSE:7203 TSE:6758 HKEX:700 HKEX:9988')];
+const india=[group('Banks',bse('HDFCBANK ICICIBANK SBIN AXISBANK KOTAKBANK')),group('IT',bse('TCS INFY HCLTECH WIPRO TECHM')),group('Energy',bse('RELIANCE ONGC NTPC POWERGRID')),group('Auto',bse('MARUTI M_M BAJAJ_AUTO EICHERMOT')),group('Pharma',bse('SUNPHARMA DRREDDY CIPLA DIVISLAB')),group('FMCG',bse('ITC HINDUNILVR NESTLEIND BRITANNIA'))];
+const names='RELIANCE HDFCBANK ICICIBANK SBIN TCS INFY HCLTECH WIPRO BHARTIARTL ITC LT MARUTI SUNPHARMA TITAN BAJFINANCE HINDUNILVR AXISBANK KOTAKBANK NTPC ASIANPAINT'.split(' ');
+const all=[...names.map(x=>'BSE:'+x),'NASDAQ:AAPL','NASDAQ:MSFT','NASDAQ:NVDA','NASDAQ:TSLA'];
+$('sym').innerHTML=all.map(x=>`<option value="${x}">${x.split(':')[1]} (${x.split(':')[0]})</option>`).join('');
+function config(el){const s=$('sym').value,base={colorTheme:'light',locale:'en',width:'100%',height:520,isTransparent:false};
+const c={'ticker-tape':{symbols:['OANDA:XAUUSD','OANDA:XAGUSD','BITSTAMP:BTCUSD','BITSTAMP:ETHUSD','FX_IDC:USDBDT','FOREXCOM:SPXUSD','NASDAQ:AAPL'].map(p=>({proName:p,title:p.split(':')[1]})),displayMode:'adaptive'},
+'market-overview':{showChart:true,tabs:[{title:'World indices',symbols:world[0].symbols},{title:'US stocks',symbols:world[1].symbols}]},
+hotlists:{exchange:'BSE',showChart:true,dateRange:'1D'},
+'market-quotes':{symbolsGroups:el.id=='qin'?india:world,showSymbolLogo:true,height:700},
+'symbol-info':{symbol:s},
+'advanced-chart':{symbol:s,autosize:true,interval:'D',theme:'light',style:'1',timezone:'Asia/Dhaka',allow_symbol_change:true,studies:['STD;Money_Flow']},
+'technical-analysis':{symbol:s,interval:'1D',showIntervalTabs:true,height:450},
+'symbol-profile':{symbol:s,height:450},
+financials:{symbol:s,displayMode:'regular',height:600},
+'stock-heatmap':{dataSource:el.dataset.src,grouping:'sector',blockSize:'market_cap_basic',blockColor:'change',hasTopBar:true,isZoomEnabled:true},
+screener:{market:'india',defaultScreen:'most_capitalized',defaultColumn:'overview',showToolbar:true,height:650},
+timeline:{feedMode:'market',market:'stock',displayMode:'regular'},
+events:{importanceFilter:'0,1',countryFilter:'in,us,gb,eu,jp,cn'}}[el.dataset.w];
+return{...base,...c}}
+function load(el){el.dataset.on=1;const d=document.createElement('div'),s=document.createElement('script');d.className='tradingview-widget-container';d.style.height='100%';
+d.innerHTML='<div class="tradingview-widget-container__widget" style="height:calc(100% - 24px)"></div><a href="https://www.tradingview.com/" target="_blank" rel="noopener" style="font-size:12px;padding:0 8px">Data by TradingView</a>';
+s.src=`https://s3.tradingview.com/external-embedding/embed-widget-${el.dataset.w}.js`;s.async=true;s.text=JSON.stringify(el.dataset.cfg?{colorTheme:'light',locale:'en',width:'100%',isTransparent:false,...JSON.parse(el.dataset.cfg)}:config(el));d.appendChild(s);el.replaceChildren(d)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);load(e.target)}}),{rootMargin:'300px'});
+document.querySelectorAll('[data-w]').forEach(el=>io.observe(el));
+$('sym').onchange=()=>['si','ch','ta','pr','fi'].forEach(i=>$(i).dataset.on&&load($(i)));
+
+let FX=null;const num=(v,d=0)=>v.toLocaleString('en-US',{maximumFractionDigits:d});
+fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(j=>{FX=j.rates;sip()}).catch(()=>{});
+function show(v){if(![...$('sym').options].some(o=>o.value==v))$('sym').add(new Option(v,v));$('sym').value=v;$('sym').onchange();$('stock').scrollIntoView()}
+let W=[];try{W=JSON.parse(localStorage.getItem('tgx_watch'))||[]}catch{}
+function wl(){try{localStorage.setItem('tgx_watch',JSON.stringify(W))}catch{}$('wl').replaceChildren(...W.flatMap((v,i)=>{const a=document.createElement('button'),b=document.createElement('button');a.textContent=v;a.onclick=()=>show(v);b.textContent='Remove';b.style.background='#d32f43';b.onclick=()=>{W.splice(i,1);wl()};return[a,b,document.createElement('br')]}))}
+$('add').onclick=()=>{const v=$('wi').value.trim().toUpperCase();if(/^[A-Z]+:[A-Z0-9_]+$/.test(v)&&!W.includes(v)){W.push(v);$('wi').value='';wl()}else $('wi').setCustomValidity('Use EXCHANGE:SYMBOL'),$('wi').reportValidity(),$('wi').setCustomValidity('')};wl();
+function sip(){const a=+$('sa').value,r=$('sr').value/1200,n=$('sy').value*12,v=r?a*((1+r)**n-1)/r*(1+r):a*n,f=x=>'৳'+num(x)+(FX?' ($'+num(x*FX.USD/FX.BDT)+')':'');$('so').innerHTML=`Invested ${f(a*n)}<b>${f(v)}</b>Projected value, not guaranteed<br><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by Exchange Rate API</a>`}
+['sa','sr','sy'].forEach(i=>$(i).oninput=sip);sip();
+const MK=[['Sydney','Australia/Sydney',600,960],['Tokyo','Asia/Tokyo',540,930,690,750],['Hong Kong','Asia/Hong_Kong',570,960,720,780],['Mumbai','Asia/Kolkata',555,930],['Frankfurt','Europe/Berlin',540,1050],['London','Europe/London',480,990],['New York','America/New_York',570,960]];
+const wall=z=>new Date(new Date().toLocaleString('en-US',{timeZone:z}));
+const hm=m=>{m=(m%1440+1440)%1440;const x=Math.floor(m/60);return(x%12||12)+':'+String(m%60).padStart(2,'0')+(x<12?' AM':' PM')};
+function clock(){const bd=wall('Asia/Dhaka');$('clock').innerHTML=`<div>Bangladesh time (Dhaka)<b style="font-size:32px">${bd.toLocaleTimeString('en-US')}</b>${bd.toDateString()}</div><div class="stats">`+MK.map(([n,z,o,c,l1,l2])=>{const d=wall(z),m=d.getHours()*60+d.getMinutes(),open=d.getDay()%6&&m>=o&&m<c&&!(l1&&m>=l1&&m<l2),diff=Math.round((bd-d)/60000);return`<div class="card">${n}<b>${d.toLocaleTimeString('en-US')}</b><span style="color:${open?'#078a5b':'#d32f43'};font-weight:700">${open?'Open':'Closed'}</span><br><small>BD time: ${hm(o+diff)} to ${hm(c+diff)}</small></div>`}).join('')+'</div><small>Stock exchange regular hours. Holidays are not included.</small>'}
+setInterval(clock,1000);clock();
+
+document.querySelectorAll('#pick button').forEach(b=>b.onclick=()=>['fxc','fxt'].forEach(i=>{const e=$(i),c=JSON.parse(e.dataset.cfg);c.symbol=b.dataset.s;e.dataset.cfg=JSON.stringify(c);if(e.dataset.on)load(e)}));
+[['btcusdt','Bitcoin'],['ethusdt','Ethereum']].forEach(([s,n])=>{let buy=0,sell=0,price=0;const el=$('of_'+s),usd=v=>'$'+Math.round(v).toLocaleString('en-US');
+function go(){const ws=new WebSocket(`wss://stream.binance.com:9443/ws/${s}@aggTrade`);ws.onmessage=e=>{const t=JSON.parse(e.data);price=+t.p;t.m?sell+=t.p*t.q:buy+=t.p*t.q};ws.onclose=()=>{el.textContent=n+': disconnected, retrying';setTimeout(go,3000)}}
+go();setInterval(()=>{if(price)el.innerHTML=`${n}<b>${usd(price)}</b><span style="color:#078a5b">Buy ${usd(buy)}</span><br><span style="color:#d32f43">Sell ${usd(sell)}</span><br>Net ${buy<sell?'-':'+'}${usd(Math.abs(buy-sell))}`},1000)});
+
+const US={Tech:'AAPL MSFT GOOGL META ORCL CRM',Chips:'NVDA AMD AVGO INTC MU',Retail:'AMZN WMT COST HD',Auto:'TSLA F GM',Banks:'JPM BAC WFC GS',Payments:'V MA PYPL',Health:'LLY JNJ UNH PFE MRK',Energy:'XOM CVX COP',Consumer:'KO PEP MCD NKE',Media:'NFLX DIS CMCSA'};
+const ST={};Object.entries(US).forEach(([s,a])=>a.split(' ').forEach(n=>ST[n]={n,s,buy:0,sell:0,dp:0,p:0,dir:0}));
+let note='';
+const G='#078a5b',R='#d32f43',money=v=>'$'+(v>=1e6?num(v/1e6,1)+'M':num(v/1e3,1)+'K')+(FX?' / ৳'+num(v*FX.BDT/1e7,2)+' cr':'');
+function draw(){const A=Object.values(ST),live=A.some(x=>x.buy+x.sell>0),val=x=>live?x.buy-x.sell:x.dp;
+const up=A.filter(x=>val(x)>0).sort((a,b)=>val(b)-val(a)).slice(0,8),dn=A.filter(x=>val(x)<0).sort((a,b)=>val(a)-val(b)).slice(0,8),S=Object.keys(US);
+const sv=(s,sign)=>A.filter(x=>x.s==s).reduce((t,x)=>t+Math.max(sign*val(x),0),0),max=Math.max(...S.flatMap(s=>[sv(s,1),sv(s,-1)]),1e-9);
+const path=(d,c,w)=>`<path class="f" d="${d}" fill="none" stroke="${c}" stroke-width="${w}" opacity=".45"/>`;
+let g=`<rect x="190" y="20" width="7" height="230" rx="3" fill="${G}"/><rect x="190" y="280" width="7" height="230" rx="3" fill="${R}"/>`;
+S.forEach((s,i)=>{const y=30+i*50;g+=`<text x="0" y="${y+3}">${s}</text>`;[[1,G,135,-4],[-1,R,395,4]].forEach(([k,c,m,o])=>{const v=sv(s,k);if(v)g+=path(`M58 ${y+o}C125 ${y+o} 125 ${m+(i-4.5)*18} 190 ${m+(i-4.5)*18}`,c,1+v/max*9)})});
+[[up,G,20],[dn,R,280]].forEach(([list,c,top])=>list.forEach((x,i)=>{const y=top+14+i*29;g+=path(`M197 ${top+115}C225 ${top+115} 220 ${y} 250 ${y}`,c,2)+`<circle cx="253" cy="${y}" r="3" fill="${c}"/><text x="260" y="${y}" style="font-size:12px">${x.n}</text><text x="260" y="${y+11}" style="fill:${c}">${live?money(Math.abs(val(x))):x.dp.toFixed(2)+'%'}</text>`}));
+g+=`<text x="260" y="10" style="fill:${G}">INFLOW</text><text x="260" y="272" style="fill:${R}">OUTFLOW</text>`;$('flow').innerHTML=g;
+const I=A.reduce((t,x)=>t+x.buy,0),O=A.reduce((t,x)=>t+x.sell,0),nu=A.filter(x=>x.dp>0).length,nd=A.filter(x=>x.dp<0).length;
+$('stats').innerHTML=[['Inflow',live?money(I):'Waiting',G],['Outflow',live?money(O):'Waiting',R],['Net flow',live?(I<O?'-':'+')+money(Math.abs(I-O)):'Waiting',I<O?R:G],['Stocks up / down',nu+' / '+nd,'#1249c4']].map(([a,v,c])=>`<div class="card" style="color:${c};border-color:${c}">${a}<b style="font-size:18px">${v}</b></div>`).join('');
+$('fs').textContent=note||live?'Live trades arriving':'Showing latest daily price change. Live amounts appear while the US market is open.'}
+const KEY='dcq74q1r01qimrs6rso0dcq74q1r01qimrs6rsog';
+let cache={};try{cache=JSON.parse(localStorage.getItem('tgx_q'))||{}}catch{}
+for(const s in cache)if(ST[s]&&Date.now()-cache[s].at<6e5){ST[s].dp=cache[s].dp;ST[s].p=cache[s].p}
+function sock(){const ws=new WebSocket('wss://ws.finnhub.io?token='+KEY);
+ws.onopen=()=>Object.keys(ST).forEach(s=>ws.send(JSON.stringify({type:'subscribe',symbol:s})));
+ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.type!=='trade')return;m.data.forEach(t=>{const x=ST[t.s];if(!x)return;if(x.p&&t.p!==x.p)x.dir=t.p>x.p?1:-1;x.p=t.p;if(x.dir>0)x.buy+=t.p*t.v;if(x.dir<0)x.sell+=t.p*t.v})};
+ws.onclose=()=>setTimeout(sock,15000+Math.random()*15000)}
+async function quotes(){let missed=false;for(const s in ST){if(cache[s]&&Date.now()-cache[s].at<6e5)continue;
+try{const r=await fetch(`https://finnhub.io/api/v1/quote?symbol=${s}&token=${KEY}`);
+if(r.status===429){note='Many visitors right now. The rest will load shortly.';missed=true;break}
+if(!r.ok){note='Live data is unavailable right now.';missed=true;break}
+const q=await r.json();ST[s].dp=q.dp||0;ST[s].p=ST[s].p||q.c;cache[s]={dp:ST[s].dp,p:q.c,at:Date.now()};try{localStorage.setItem('tgx_q',JSON.stringify(cache))}catch{}}catch{note='Check your internet connection.';missed=true;break}
+await new Promise(r=>setTimeout(r,120))}
+if(!missed)note='';setTimeout(quotes,missed?65000:6e5)}
+sock();quotes();draw();setInterval(()=>{draw();check()},2000);
+let AL=[];try{AL=JSON.parse(localStorage.getItem('tgx_al'))||[]}catch{}
+const coin={};
+function saveAl(){try{localStorage.setItem('tgx_al',JSON.stringify(AL))}catch{}$('al').replaceChildren(...AL.map((x,i)=>{const b=document.createElement('button');b.textContent=`${x.s} ${x.up?'above':'below'} $${x.t}${x.hit?' (reached)':''}  ✕`;if(x.hit)b.style.background=G;b.onclick=()=>{AL.splice(i,1);saveAl()};return b}))}
+const price=s=>coin[s]||(ST[s]&&ST[s].p);
+function check(){AL.forEach(x=>{const p=price(x.s);if(x.hit||!p)return;if(x.up?p>=x.t:p<=x.t){x.hit=true;saveAl();$('am').textContent=`Alert: ${x.s} is now $${p}`;navigator.vibrate&&navigator.vibrate(300)}})}
+$('as').innerHTML=['BTC','ETH',...Object.keys(ST)].map(s=>`<option>${s}</option>`).join('');
+$('ab').onclick=()=>{const t=+$('at').value,s=$('as').value,p=price(s);if(!(t>0))return $('am').textContent='Enter a price.';if(!p)return $('am').textContent='Price not loaded yet. Try again shortly.';AL.push({s,t,up:t>p});$('at').value='';$('am').textContent='Alert saved.';saveAl()};saveAl();
+['BTC','ETH'].forEach(c=>{(function go(){const w=new WebSocket(`wss://stream.binance.com:9443/ws/${c.toLowerCase()}usdt@miniTicker`);w.onmessage=e=>{coin[c]=+JSON.parse(e.data).c;check()};w.onclose=()=>setTimeout(go,5000)})()});
+function risk(){const b=+$('rb').value,pc=+$('rp').value,en=+$('re').value,sl=+$('rs').value,loss=b*pc/100,d=Math.abs(en-sl),q=d?loss/d:0;$('ro').innerHTML=`Maximum loss $${num(loss,2)}${FX?' / ৳'+num(loss*FX.BDT):''}<b>${num(q,4)} units</b>Position size for this stop loss. Fees and slippage not included.`}
+['rb','rp','re','rs'].forEach(i=>$(i).oninput=risk);risk();
+</script></body></html>
